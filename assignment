@@ -1,0 +1,74 @@
+Introduction
+Fluency in AI interactions matters deeply for African education because it ensures students receive contextually relevant, culturally grounded, and curriculum-aligned support. Without fluency, learners face alien examples, inaccessible language, and missed opportunities to connect knowledge with their lived realities.
+
+Interaction A: Science Tutoring
+Current: “Explain photosynthesis.”
+Redesigned:
+
+Delegation:
+
+Human: Provide local curriculum references (Kenya CBC).
+
+AI: Deliver explanations with cultural analogies.
+
+Description:
+
+Product: Clear explanation of photosynthesis.
+
+Process: Step-by-step reasoning with local plant examples.
+
+Performance: Simple Swahili, supportive tone.
+
+Discernment: Include reasoning trace; flag if sources conflict.
+
+Prompt:  
+“Explain photosynthesis using matooke ripening and maize leaves. Use simple Swahili. Act as a supportive older sibling. Do not use terms like ‘snow’ or ‘winter.’”
+
+Temperature: Low → ensures accuracy and focus.
+
+RAG safeguard: Pull Kenya Institute of Curriculum Development (KICD) science docs to anchor facts, preventing hallucinations.
+
+Interaction B: Math Homework Help
+Current: “Solve this algebra problem.”
+Redesigned:
+
+Agency Modality: Configure AI as an Autonomous Ranger.
+
+Knowledge Boundaries: Kenya CBC math syllabus only; avoid external/unverified sources.
+
+Behavior Patterns:
+
+Step-by-step solutions.
+
+Offline-friendly (short, compressed responses for low bandwidth).
+
+Encourage student reasoning before giving final answer.
+
+Prompt:  
+“You are a math ranger helping secondary students in rural Kenya. Solve algebra problems step-by-step, referencing M-Pesa transaction examples. Do not use Western banking analogies.”
+
+Temperature: Low → predictable, syllabus-aligned outputs.
+
+RAG safeguard: Link to KICD math curriculum PDFs to verify formulas and examples.
+
+Interaction C: Parent Progress Report
+Current: “Summarize my child’s performance.”
+Redesigned:
+
+Diligence Principles:
+
+Bias Awareness: Avoid overgeneralizations; highlight strengths and areas for growth.
+
+Transparency: State clearly what comes from AI vs. actual quiz scores.
+
+Fact-checking: Cross-check against stored student quiz data.
+
+Prompt:  
+“Summarize my child’s progress using actual quiz scores. Be transparent about AI’s role. Highlight strengths and areas needing support. Do not exaggerate or assume future performance.”
+
+Temperature: Low → ensures factual, consistent reporting.
+
+RAG safeguard: Pull verified quiz score data from EduSavvy system before generating summary.
+
+Reflection
+Moving from Automation → Augmentation → Agency transforms student outcomes. Automation provides basic answers but risks irrelevance. Augmentation enriches learning with cultural context and curriculum alignment. Agency empowers AI to act as a trusted ranger—working independently yet responsibly within defined boundaries. This shift builds confidence, reduces misinformation, and ensures African learners see themselves reflected in their education, fostering deeper engagement and ownership of knowledge.
